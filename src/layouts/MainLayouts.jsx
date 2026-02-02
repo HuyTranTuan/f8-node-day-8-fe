@@ -1,0 +1,12 @@
+import { Outlet } from "react-router";
+
+export default function MainLayout() {
+  return (
+    <>
+      <header>
+        <title>MainLayout</title>
+      </header>
+      <Outlet />
+    </>
+  );
+}
